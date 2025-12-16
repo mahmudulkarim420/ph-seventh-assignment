@@ -1,0 +1,92 @@
+[
+  {
+    "id": "#1001",
+    "title": "Login page error",
+    "description": "Users are unable to login with valid credentials. The issue occurs on both desktop and mobile devices, causing frustration and multiple failed attempts.",
+    "customer": "John Doe",
+    "status": "Open",
+    "createdAt": "2025-09-24",
+    "priority": "HIGH PRIORITY"
+  },
+  {
+    "id": "#1002",
+    "title": "Profile picture not uploading",
+    "description": "Uploading a profile picture fails with a 500 server error. Users report that after selecting an image, the upload progress bar freezes and nothing happens.",
+    "customer": "Jane Smith",
+    "status": "In Progress",
+    "createdAt": "2025-09-23",
+    "priority": "MEDIUM PRIORITY"
+  },
+  {
+    "id": "#1003",
+    "title": "Password reset email not received",
+    "description": "Some users do not receive password reset emails. This prevents them from logging in and completing account recovery, causing support tickets to increase.",
+    "customer": "Alice Brown",
+    "status": "Open",
+    "createdAt": "2025-09-22",
+    "priority": "HIGH PRIORITY"
+  },
+  {
+    "id": "#1004",
+    "title": "Dashboard loading slowly",
+    "description": "The dashboard takes more than 10 seconds to load, especially when multiple widgets are active. This leads to decreased productivity and user dissatisfaction.",
+    "customer": "Bob Johnson",
+    "status": "In Progress",
+    "createdAt": "2025-09-21",
+    "priority": "MEDIUM PRIORITY"
+  },
+  {
+    "id": "#1005",
+    "title": "Error 404 on help page",
+    "description": "When users try to access the help page, it returns a 404 error. This prevents users from finding documentation and assistance for common problems.",
+    "customer": "Carol White",
+    "status": "Resolved",
+    "createdAt": "2025-09-20",
+    "priority": "LOW PRIORITY"
+  },
+  {
+    "id": "#1006",
+    "title": "Notifications not showing",
+    "description": "Users are not receiving notifications for new messages. Even after refreshing the page, the notifications panel remains empty, causing missed communication.",
+    "customer": "David Lee",
+    "status": "Open",
+    "createdAt": "2025-09-19",
+    "priority": "HIGH PRIORITY"
+  },
+  {
+    "id": "#1007",
+    "title": "Incorrect total in invoice",
+    "description": "The invoice total does not match the sum of individual line items. Customers report discrepancies, causing confusion and repeated support requests.",
+    "customer": "Eva Green",
+    "status": "In Progress",
+    "createdAt": "2025-09-18",
+    "priority": "MEDIUM PRIORITY"
+  },
+  {
+    "id": "#1008",
+    "title": "Search function not working",
+    "description": "The search function returns no results even for items that exist in the database. Users are unable to find products or orders efficiently, impacting usability.",
+    "customer": "Frank Adams",
+    "status": "Open",
+    "createdAt": "2025-09-17",
+    "priority": "HIGH PRIORITY"
+  },
+  {
+    "id": "#1009",
+    "title": "Unable to download report",
+    "description": "Users fail to download reports in PDF format. Even after multiple attempts, the download either fails or produces a corrupted file, affecting reporting tasks.",
+    "customer": "Grace Miller",
+    "status": "Resolved",
+    "createdAt": "2025-09-16",
+    "priority": "MEDIUM PRIORITY"
+  },
+  {
+    "id": "#1010",
+    "title": "Typo in homepage banner",
+    "description": "The homepage banner contains spelling mistakes and grammatical errors. This affects the professional appearance of the website and may confuse visitors.",
+    "customer": "Henry Davis",
+    "status": "Resolved",
+    "createdAt": "2025-09-15",
+    "priority": "LOW PRIORITY"
+  }
+]
